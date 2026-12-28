@@ -8,6 +8,8 @@ lang: "fr"
 originalUrl: "http://fannyb.typepad.com/fannysworld/2006/06/ma_caisse_.html"
 ---
 
-<div class="embed"><iframe src="https://www.youtube.com/embed/wc8qKxfqnkA" title="Contenu intégré" loading="lazy" allowfullscreen></iframe></div>
+*Cette vidéo n'est plus disponible.*
+
+<!-- <div class="embed"><iframe src="https://www.youtube.com/embed/wc8qKxfqnkA" title="Contenu intégré" loading="lazy" allowfullscreen></iframe></div> -->
 
 Je veux celle la finalement.

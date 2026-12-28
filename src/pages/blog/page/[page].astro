@@ -24,7 +24,7 @@ export const getStaticPaths = (async () => {
 const { page, lastPage, posts } = Astro.props;
 ---
 
-<BaseLayout title={`Posts, page ${page}`} description={`All blog posts, page ${page}`}>
-  <h1>Posts</h1>
+<BaseLayout title={`Articles, page ${page}`} description={`Tous les articles du blog, page ${page}`}>
+  <h1>Articles</h1>
   <PostList posts={posts} page={page} lastPage={lastPage} />
 </BaseLayout>

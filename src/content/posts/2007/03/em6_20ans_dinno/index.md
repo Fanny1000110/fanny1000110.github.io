@@ -7,7 +7,9 @@ lang: "fr"
 originalUrl: "http://fannyb.typepad.com/fannysworld/2007/03/em6_20ans_dinno.html"
 ---
 
-<div class="embed"><iframe src="https://www.dailymotion.com/embed/video/x1dgao" title="Contenu intégré" loading="lazy" allowfullscreen></iframe></div>
+*Cette vidéo n'est plus disponible.*
+
+<!-- <div class="embed"><iframe src="https://www.dailymotion.com/embed/video/x1dgao" title="Contenu intégré" loading="lazy" allowfullscreen></iframe></div> -->
 
 [E=M6 : 20ans d'innovations informatique](http://www.dailymotion.com/video/x1dgao_em6-20ans-dinnovations-informatique)  
 Vidéo envoyée par [fannysparty](http://www.dailymotion.com/fannysparty)

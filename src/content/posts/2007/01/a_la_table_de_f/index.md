@@ -7,7 +7,9 @@ lang: "fr"
 originalUrl: "http://fannyb.typepad.com/fannysworld/2007/01/a_la_table_de_f.html"
 ---
 
-<div class="embed"><iframe src="https://www.dailymotion.com/embed/video/xyjva" title="Contenu intégré" loading="lazy" allowfullscreen></iframe></div>
+*Cette vidéo n'est plus disponible.*
+
+<!-- <div class="embed"><iframe src="https://www.dailymotion.com/embed/video/xyjva" title="Contenu intégré" loading="lazy" allowfullscreen></iframe></div> -->
 
 [A la table de Fabrice et Joe](http://www.dailymotion.com/video/xyjva_a-la-table-de-fabrice-et-joe)  
 Vidéo envoyée par [fannysparty](http://www.dailymotion.com/fannysparty)

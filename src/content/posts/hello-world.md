@@ -1,7 +1,7 @@
 ---
-title: "Hello world!"
+title: "Bonjour tout le monde !"
 date: 2026-12-28
-summary: "The website is live."
+summary: "Le site est en ligne."
 ---
 
-Coming soon...
+Bientôt en ligne…

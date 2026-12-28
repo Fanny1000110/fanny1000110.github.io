@@ -7,7 +7,9 @@ lang: "fr"
 originalUrl: "http://fannyb.typepad.com/fannysworld/2007/03/next_in_the_cit.html"
 ---
 
-<div class="embed"><iframe src="https://www.dailymotion.com/embed/video/x1dq37" title="Contenu intégré" loading="lazy" allowfullscreen></iframe></div>
+*Cette vidéo n'est plus disponible.*
+
+<!-- <div class="embed"><iframe src="https://www.dailymotion.com/embed/video/x1dq37" title="Contenu intégré" loading="lazy" allowfullscreen></iframe></div> -->
 
 [Next in the City - 3GSM Barcelone](http://www.dailymotion.com/video/x1dq37_next-in-the-city-3gsm-barcelone)  
 Vidéo envoyée par [fannysparty](http://www.dailymotion.com/fannysparty)

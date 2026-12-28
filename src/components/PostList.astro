@@ -10,14 +10,14 @@ interface Props {
 }
 
 const { posts, page = 1, lastPage = 1 } = Astro.props;
-const pageUrl = (n: number) => (n === 1 ? "/blog" : `/blog/page/${n}`);
+const pageUrl = (n: number) => (n === 1 ? "/blog/" : `/blog/page/${n}/`);
 ---
 
 {
   posts.map(({ id, data }) => (
     <article class="post-entry">
       <h2>
-        <a href={`/blog/${id}`} lang={data.lang}>{data.title}</a>
+        <a href={`/blog/${id}/`} lang={data.lang}>{data.title}</a>
       </h2>
       <div class="post-meta">
         <PostDate date={data.date} />
@@ -31,9 +31,9 @@ const pageUrl = (n: number) => (n === 1 ? "/blog" : `/blog/page/${n}`);
 {
   lastPage > 1 && (
     <nav class="pagination" aria-label="Pagination">
-      {page > 1 && <a href={pageUrl(page - 1)} rel="prev">← Newer</a>}
-      <span>Page {page} of {lastPage}</span>
-      {page < lastPage && <a href={pageUrl(page + 1)} rel="next">Older →</a>}
+      {page > 1 && <a href={pageUrl(page - 1)} rel="prev">← Plus récents</a>}
+      <span>Page {page} sur {lastPage}</span>
+      {page < lastPage && <a href={pageUrl(page + 1)} rel="next">Plus anciens →</a>}
     </nav>
   )
 }

@@ -7,7 +7,9 @@ lang: "fr"
 originalUrl: "http://fannyb.typepad.com/fannysworld/2006/10/pub_xbox_360_sa.html"
 ---
 
-<div class="embed"><iframe src="https://www.dailymotion.com/embed/video/xhe4v" title="Contenu intégré" loading="lazy" allowfullscreen></iframe></div>
+*Cette vidéo n'est plus disponible.*
+
+<!-- <div class="embed"><iframe src="https://www.dailymotion.com/embed/video/xhe4v" title="Contenu intégré" loading="lazy" allowfullscreen></iframe></div> -->
 
 [Pub Xbox 360 Sans fil](http://www.dailymotion.com/video/xhe4v_pub-xbox-360-sans-fil)  
 Vidéo envoyée par [Leaguexbox](http://www.dailymotion.com/Leaguexbox)

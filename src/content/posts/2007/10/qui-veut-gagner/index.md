@@ -14,7 +14,9 @@ A gagner il y a : des jeux Naruto : Rise of a Ninja, des consoles Xbox 360, des 
 
 Au passage, la deuxième vidéo second Developer Diary de Naruto : Rise of a Ninja.
 
-<div class="embed"><iframe src="https://www.dailymotion.com/embed/video/x39ts8" title="Contenu intégré" loading="lazy" allowfullscreen></iframe></div>
+*Cette vidéo n'est plus disponible.*
+
+<!-- <div class="embed"><iframe src="https://www.dailymotion.com/embed/video/x39ts8" title="Contenu intégré" loading="lazy" allowfullscreen></iframe></div> -->
 
 **[Naruto Rise of a Ninja: Dev Diary 2, Combat](http://www.dailymotion.com/video/x39ts8_naruto-rise-of-a-ninja-dev-diary-2)**  
 *envoyé par [ubi](http://www.dailymotion.com/ubi)*

@@ -7,7 +7,9 @@ lang: "fr"
 originalUrl: "http://fannyb.typepad.com/fannysworld/2006/09/clip_promo_wii.html"
 ---
 
-<div class="embed"><iframe src="https://www.dailymotion.com/embed/video/xee0o" title="Contenu intégré" loading="lazy" allowfullscreen></iframe></div>
+*Cette vidéo n'est plus disponible.*
+
+<!-- <div class="embed"><iframe src="https://www.dailymotion.com/embed/video/xee0o" title="Contenu intégré" loading="lazy" allowfullscreen></iframe></div> -->
 
 [Clip promo Wii](http://www.dailymotion.com/video/xee0o_clip-promo-wii)  
 Vidéo envoyée par [fannysparty](http://www.dailymotion.com/fannysparty)

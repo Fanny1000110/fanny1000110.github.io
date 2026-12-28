@@ -8,7 +8,9 @@ lang: "fr"
 originalUrl: "http://fannyb.typepad.com/fannysworld/2006/09/un_eurostar_sou.html"
 ---
 
-<div class="embed"><iframe src="https://www.dailymotion.com/embed/video/xee3f" title="Contenu intégré" loading="lazy" allowfullscreen></iframe></div>
+*Cette vidéo n'est plus disponible.*
+
+<!-- <div class="embed"><iframe src="https://www.dailymotion.com/embed/video/xee3f" title="Contenu intégré" loading="lazy" allowfullscreen></iframe></div> -->
 
 [Un Eurostar sous DS](http://www.dailymotion.com/video/xee3f_un-eurostar-sous-ds)  
 Vidéo envoyée par [fannysparty](http://www.dailymotion.com/fannysparty)

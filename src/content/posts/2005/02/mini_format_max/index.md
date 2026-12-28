@@ -37,4 +37,4 @@ Memory Stick Pro DuoTM :
 \- 256 MB : 84.50 EUR TTC  
 \- 512 MB : 145.50 EUR TTC
 
-Une carte d'une valeur de 99 euro sera offerte par tirage au sort lors de la prochaine [Fanny's Party](/blog/2005/01/fannys_party_11).
+Une carte d'une valeur de 99 euro sera offerte par tirage au sort lors de la prochaine [Fanny's Party](/blog/2005/01/fannys_party_11/).

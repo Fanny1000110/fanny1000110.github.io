@@ -7,7 +7,9 @@ lang: "fr"
 originalUrl: "http://fannyb.typepad.com/fannysworld/2007/01/petit_bonjour_m.html"
 ---
 
-<div class="embed"><iframe src="https://www.dailymotion.com/embed/video/xyjbu" title="Contenu intégré" loading="lazy" allowfullscreen></iframe></div>
+*Cette vidéo n'est plus disponible.*
+
+<!-- <div class="embed"><iframe src="https://www.dailymotion.com/embed/video/xyjbu" title="Contenu intégré" loading="lazy" allowfullscreen></iframe></div> -->
 
 [Petit bonjour matinal](http://www.dailymotion.com/video/xyjbu_petit-bonjour-matinal)  
 Vidéo envoyée par [fannysparty](http://www.dailymotion.com/fannysparty)

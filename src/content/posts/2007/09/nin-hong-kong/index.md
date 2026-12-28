@@ -7,7 +7,9 @@ lang: "fr"
 originalUrl: "http://fannyb.typepad.com/fannysworld/2007/09/nin-hong-kong.html"
 ---
 
-<div class="embed"><iframe src="https://www.dailymotion.com/embed/video/x2z1et" title="Contenu intégré" loading="lazy" allowfullscreen></iframe></div>
+*Cette vidéo n'est plus disponible.*
+
+<!-- <div class="embed"><iframe src="https://www.dailymotion.com/embed/video/x2z1et" title="Contenu intégré" loading="lazy" allowfullscreen></iframe></div> -->
 
 [NIN à Hong Kong](http://www.dailymotion.com/video/x2z1et_nin-a-hong-kong_events)  
 Vidéo envoyée par [fannysparty](http://www.dailymotion.com/fannysparty)

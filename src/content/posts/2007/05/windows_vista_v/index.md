@@ -7,7 +7,9 @@ lang: "fr"
 originalUrl: "http://fannyb.typepad.com/fannysworld/2007/05/windows_vista_v.html"
 ---
 
-<div class="embed"><iframe src="https://www.dailymotion.com/embed/video/x1yq5i" title="Contenu intégré" loading="lazy" allowfullscreen></iframe></div>
+*Cette vidéo n'est plus disponible.*
+
+<!-- <div class="embed"><iframe src="https://www.dailymotion.com/embed/video/x1yq5i" title="Contenu intégré" loading="lazy" allowfullscreen></iframe></div> -->
 
 [Windows Vista vu par Microsoft](http://www.dailymotion.com/video/x1yq5i_windows-vista-vu-par-microsoft)  
 Vidéo envoyée par [fannysparty](http://www.dailymotion.com/fannysparty)

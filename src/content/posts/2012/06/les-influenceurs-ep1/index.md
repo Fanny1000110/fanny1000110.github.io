@@ -17,4 +17,6 @@ Ma demande officielle à Bruno Maisonnier lors d'Innorobo.
 
 <div class="embed"><iframe src="https://player.vimeo.com/video/43829349" title="Contenu intégré" loading="lazy" allowfullscreen></iframe></div>
 
-<div class="embed"><iframe src="https://player.vimeo.com/video/44002034" title="Contenu intégré" loading="lazy" allowfullscreen></iframe></div>
+*Cette vidéo n'est plus disponible.*
+
+<!-- <div class="embed"><iframe src="https://player.vimeo.com/video/44002034" title="Contenu intégré" loading="lazy" allowfullscreen></iframe></div> -->

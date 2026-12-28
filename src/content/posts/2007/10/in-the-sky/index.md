@@ -12,14 +12,18 @@ Parceque ça détend de voir ça.
 
 Et puis l'arrivée à Hong Kong...
 
-<div class="embed"><iframe src="https://www.dailymotion.com/embed/video/x34uqy" title="Contenu intégré" loading="lazy" allowfullscreen></iframe></div>
+*Cette vidéo n'est plus disponible.*
+
+<!-- <div class="embed"><iframe src="https://www.dailymotion.com/embed/video/x34uqy" title="Contenu intégré" loading="lazy" allowfullscreen></iframe></div> -->
 
 **[Atterissage à Hong Kong](http://www.dailymotion.com/video/x34uqy_atterissage-a-hong-kong_travel)**  
 *envoyé par [fannysparty](http://www.dailymotion.com/fannysparty)*
 
 Et l'Airport Express...
 
-<div class="embed"><iframe src="https://www.dailymotion.com/embed/video/x354o6" title="Contenu intégré" loading="lazy" allowfullscreen></iframe></div>
+*Cette vidéo n'est plus disponible.*
+
+<!-- <div class="embed"><iframe src="https://www.dailymotion.com/embed/video/x354o6" title="Contenu intégré" loading="lazy" allowfullscreen></iframe></div> -->
 
 **[Airport Express](http://www.dailymotion.com/video/x354o6_airport-express_travel)**  
 *envoyé par [fannysparty](http://www.dailymotion.com/fannysparty)*

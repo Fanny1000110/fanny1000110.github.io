@@ -8,24 +8,35 @@ export async function getPublishedPosts() {
   return posts.sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
 }
 
+let firstYear: Promise<number | undefined> | undefined;
+
+/** Year of the oldest post. Computed once, as every page shows it. */
+export function getFirstYear() {
+  firstYear ??= getPublishedPosts().then((posts) => posts.at(-1)?.data.date.getUTCFullYear());
+  return firstYear;
+}
+
 // Post dates are stored as UTC, so format them as UTC wherever the site is built.
-export const formatDate = new Intl.DateTimeFormat("en-US", {
+export const formatDate = new Intl.DateTimeFormat("fr-FR", {
   year: "numeric",
   month: "long",
   day: "numeric",
   timeZone: "UTC",
 }).format;
 
-export const formatDay = new Intl.DateTimeFormat("en-US", {
+export const formatDay = new Intl.DateTimeFormat("fr-FR", {
   month: "short",
   day: "numeric",
   timeZone: "UTC",
 }).format;
 
-export const formatMonth = new Intl.DateTimeFormat("en-US", {
-  month: "long",
-  timeZone: "UTC",
-}).format;
+const monthName = new Intl.DateTimeFormat("fr-FR", { month: "long", timeZone: "UTC" });
+
+/** Month with a capital, as it is only used in titles and lists. */
+export function formatMonth(date: Date) {
+  const name = monthName.format(date);
+  return name[0].toUpperCase() + name.slice(1);
+}
 
 /** URL name of a tag. Case, accents and punctuation don't matter: "Sony" = "sony". */
 export function tagSlug(tag: string) {
@@ -80,7 +91,7 @@ export async function getArchive() {
       .map(([month, posts]) => ({
         month,
         name: formatMonth(new Date(`${year}-${month}-01`)),
-        url: `/blog/${year}/${month}`,
+        url: `/blog/${year}/${month}/`,
         posts,
       }))
       .reverse(),

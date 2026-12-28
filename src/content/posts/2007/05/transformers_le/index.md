@@ -7,7 +7,9 @@ lang: "fr"
 originalUrl: "http://fannyb.typepad.com/fannysworld/2007/05/transformers_le.html"
 ---
 
-<div class="embed"><iframe src="https://www.dailymotion.com/embed/video/x1xhac" title="Contenu intégré" loading="lazy" allowfullscreen></iframe></div>
+*Cette vidéo n'est plus disponible.*
+
+<!-- <div class="embed"><iframe src="https://www.dailymotion.com/embed/video/x1xhac" title="Contenu intégré" loading="lazy" allowfullscreen></iframe></div> -->
 
 [Transformers le jeu](http://www.dailymotion.com/video/x1xhac_transformers-le-jeu)  
 Vidéo envoyée par [fannysparty](http://www.dailymotion.com/fannysparty)

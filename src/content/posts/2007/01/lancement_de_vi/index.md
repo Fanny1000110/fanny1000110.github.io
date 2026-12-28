@@ -11,7 +11,9 @@ originalUrl: "http://fannyb.typepad.com/fannysworld/2007/01/lancement_de_vi.html
 
 ![](./30012007004.webp)
 
-<div class="embed"><iframe src="https://www.dailymotion.com/embed/video/x13nab" title="Contenu intégré" loading="lazy" allowfullscreen></iframe></div>
+*Cette vidéo n'est plus disponible.*
+
+<!-- <div class="embed"><iframe src="https://www.dailymotion.com/embed/video/x13nab" title="Contenu intégré" loading="lazy" allowfullscreen></iframe></div> -->
 
 **[Windows Vista Party](http://5.upload.dailymotion.com/video/x13nab_windows-vista-party)**  
 *envoyé par [fannysparty](http://5.upload.dailymotion.com/fannysparty)*

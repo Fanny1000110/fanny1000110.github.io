@@ -14,4 +14,4 @@ Très compact, son boîtier d’à peine 2 cm d’épaisseur et ses 176 g le fon
 Il couvre toute la France et propose l’ensemble complet de services et d’informations de voyage disponible sur MobileNavigator½4. L’utilisation de cet appareil ne requiert ni téléchargement, ni programmation, ni mise à niveau de mémoire ou connaissance technique. L’utilisateur entre simplement les détails de sa destination et obtient vocalement des directives détaillées ainsi que des informations sur les points d’intérêt et autres données, automatiquement mises à jour en fonction de sa position réelle.  
 En France, NAVIGON MobileNavigator|blue Edition est disponible auprès des enseignes FNAC, Surcouf et Conforama ainsi que par correspondance dans les catalogues La Redoute et La Maison de Valérie, au prix conseillé de **399** €. Il sera disponible dès la mi-novembre 2004.
 
-Je devrais pouvoir bientôt le test et vous donner mon avis et avec un peu de chance nous l'aurons à la soirée du [15/12/2004](/blog/2004/11/fannys_party_10).
+Je devrais pouvoir bientôt le test et vous donner mon avis et avec un peu de chance nous l'aurons à la soirée du [15/12/2004](/blog/2004/11/fannys_party_10/).

@@ -1,0 +1,87 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Contact from "../components/Contact.astro";
+import { LEGAL, SITE } from "../consts";
+---
+
+<BaseLayout
+  title="Politique de confidentialité"
+  description={`Politique de confidentialité du site de ${SITE.author}`}
+>
+  <article class="post-content">
+    <h1>Politique de confidentialité</h1>
+    <p>
+      Ce site n'a ni compte, ni formulaire, ni publicité{SITE.gaId ? "" : ", ni mesure d'audience"}.
+      Les vidéos ne sont chargées qu'avec votre accord.
+    </p>
+
+    <h2>Responsable du traitement</h2>
+    <p>{LEGAL.publisher}. Contact : <Contact /></p>
+
+    <h2>Hébergement</h2>
+    <p>
+      Le site est hébergé par GitHub, Inc. (États-Unis), qui reçoit votre adresse IP et des données
+      techniques de connexion pour afficher les pages et assurer leur sécurité. Ce traitement repose
+      sur l'intérêt légitime à publier un site qui fonctionne. {LEGAL.publisher} n'a pas accès à ces
+      données. Leur durée de conservation et les garanties qui encadrent leur transfert hors de
+      l'Union européenne sont décrites dans la
+      <a href="https://docs.github.com/fr/site-policy/privacy-policies/github-general-privacy-statement">déclaration de confidentialité de GitHub</a>.
+    </p>
+
+    <h2>Vidéos</h2>
+    <p>
+      Certains articles contiennent des vidéos hébergées par d'autres services. Elles ne se chargent
+      que si vous acceptez dans le bandeau, ou si vous cliquez sur « Lire la vidéo », auquel cas seule
+      cette vidéo est chargée. Le service reçoit alors votre adresse IP et peut déposer des cookies,
+      selon ses propres règles et parfois depuis un pays hors de l'Union européenne :
+    </p>
+    <ul>
+      <li><a href="https://policies.google.com/privacy?hl=fr">YouTube (Google)</a></li>
+      <li><a href="https://legal.dailymotion.com/fr/politique-de-confidentialite/">Dailymotion</a></li>
+      <li><a href="https://vimeo.com/legal/privacy">Vimeo</a></li>
+    </ul>
+    <p>
+      Ce traitement repose sur votre consentement. Vous pouvez le retirer à tout moment :
+      <button type="button" class="link-button" data-consent-open>modifier mon choix</button>.
+    </p>
+    {
+      SITE.gaId && (
+        <>
+          <h2>Mesure d'audience</h2>
+          <p>
+            Avec votre accord, Google Analytics mesure la fréquentation du site et dépose des cookies.
+          </p>
+        </>
+      )
+    }
+
+    <h2>Informations enregistrées dans votre navigateur</h2>
+    <p>Le site n'utilise pas de cookie lui-même. Il enregistre seulement, dans votre navigateur :</p>
+    <ul>
+      <li>votre choix de thème clair ou sombre, si vous utilisez le bouton, jusqu'à ce que vous l'effaciez ;</li>
+      <li>votre choix concernant les vidéos, redemandé au bout de 6 mois.</li>
+    </ul>
+
+    <h2>Images et liens externes</h2>
+    <p>
+      Quelques anciens articles affichent des images restées sur d'autres sites, qui reçoivent alors
+      votre adresse IP. Les icônes de réseaux sociaux sont de simples liens : ces réseaux ne reçoivent
+      rien tant que vous ne cliquez pas.
+    </p>
+
+    <h2>Personnes citées dans les articles</h2>
+    <p>
+      Des articles mentionnent des personnes ou montrent des photos d'événements. Si vous êtes
+      concerné, vous pouvez demander la correction ou le retrait de ces informations.
+    </p>
+
+    <h2>Vos droits</h2>
+    <p>
+      Vous pouvez demander l'accès à vos données, leur rectification, leur effacement ou la limitation
+      de leur traitement, et vous opposer à leur utilisation : <Contact />. Vous pouvez aussi adresser
+      une réclamation à la <a href="https://www.cnil.fr/fr/plaintes">CNIL</a>.
+    </p>
+
+    <p class="post-meta">Dernière mise à jour : 28 décembre 2026</p>
+  </article>
+</BaseLayout>

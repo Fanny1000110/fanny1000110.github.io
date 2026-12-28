@@ -3,6 +3,7 @@ import type { GetStaticPaths } from "astro";
 import BaseLayout from "../../../layouts/BaseLayout.astro";
 import MonthLinks from "../../../components/MonthLinks.astro";
 import { formatDay, getArchive } from "../../../lib/posts";
+import { breadcrumbs } from "../../../lib/seo";
 
 export const getStaticPaths = (async () => {
   const years = await getArchive();
@@ -15,32 +16,33 @@ export const getStaticPaths = (async () => {
 const { year, count, months, newer, older } = Astro.props;
 ---
 
-<BaseLayout title={`Posts from ${year}`} description={`All blog posts from ${year}`}>
-  <nav class="breadcrumb" aria-label="Breadcrumb">
-    <a href="/blog">Blog</a> › <a href="/archives">Archives</a> › <span aria-current="page">{year}</span>
+<BaseLayout title={`Articles de ${year}`} description={`Tous les articles du blog en ${year}`}
+  jsonLd={breadcrumbs([["Blog", "/blog/"], ["Archives", "/archives/"], [year, `/blog/${year}/`]])}>
+  <nav class="breadcrumb" aria-label="Fil d'Ariane">
+    <a href="/blog/">Blog</a> › <a href="/archives/">Archives</a> › <span aria-current="page">{year}</span>
   </nav>
-  <h1>{year} <span class="archive-count">{count}</span></h1>
+  <h1>{year} <span class="archive-count">({count})</span></h1>
   <MonthLinks months={months} />
   {
     months.toReversed().map(({ name, url, posts }) => (
       <section class="archive-month">
         <h2>
           <a href={url}>{name}</a>
-          <span class="archive-count">{posts.length}</span>
+          <span class="archive-count">({posts.length})</span>
         </h2>
         <ul>
           {posts.map(({ id, data }) => (
             <li>
               <time datetime={data.date.toISOString()}>{formatDay(data.date)}</time>
-              <a href={`/blog/${id}`} lang={data.lang}>{data.title}</a>
+              <a href={`/blog/${id}/`} lang={data.lang}>{data.title}</a>
             </li>
           ))}
         </ul>
       </section>
     ))
   }
-  <nav class="pagination" aria-label="Other years">
-    {newer && <a href={`/blog/${newer}`} rel="prev">← {newer}</a>}
-    {older && <a href={`/blog/${older}`} rel="next">{older} →</a>}
+  <nav class="pagination" aria-label="Autres années">
+    {newer && <a href={`/blog/${newer}/`} rel="prev">← {newer}</a>}
+    {older && <a href={`/blog/${older}/`} rel="next">{older} →</a>}
   </nav>
 </BaseLayout>

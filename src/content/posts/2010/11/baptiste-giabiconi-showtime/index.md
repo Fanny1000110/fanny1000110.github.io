@@ -15,6 +15,8 @@ Vu, Fanny Bouton se rendant dans une suite du Plaza Athénéé pour rejoindre Ba
 
   En tout cas c'est ce genre de rencontre qui me fait aimer ce que je fais. La 3ème personne qui prend part à la discussion est Side Hajjaji, le producteur. Je vous laisse seul juge du single. Perso les 1ère note me ramène bien des années en arrière mais quand il commence à chanter je trouve que ça bouge bien et que la voix est belle (il doit avoir un défaut caché ;) quand même). Je vois bien l'extrait en bande son de "Gossip Girl"... 
 
-<div class="embed"><iframe src="https://www.dailymotion.com/embed/video/xfa3be" title="Contenu intégré" loading="lazy" allowfullscreen></iframe></div>
+*Cette vidéo n'est plus disponible.*
+
+<!-- <div class="embed"><iframe src="https://www.dailymotion.com/embed/video/xfa3be" title="Contenu intégré" loading="lazy" allowfullscreen></iframe></div> -->
 
 Bon pour rire on m'a demandé 50 000 euro par photo prise... J'ai dû payer en nature... en lui faisant la bise... Je sais, ma vie est pénible !

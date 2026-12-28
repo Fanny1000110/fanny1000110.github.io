@@ -4,17 +4,23 @@
 <button
   class="theme-toggle"
   id="theme-toggle"
-  aria-label="Toggle color theme"
-  title="Toggle theme"
+  aria-label="Changer de thème"
+  title="Thème clair ou sombre"
 >
-  <span aria-hidden="true">🌓</span>
+  <svg viewBox="0 0 24 24" aria-hidden="true">
+    <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"></circle>
+    <path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"></path>
+  </svg>
 </button>
 
 <script>
   const btn = document.getElementById("theme-toggle");
   btn?.addEventListener("click", () => {
     const root = document.documentElement;
-    const next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+    const current =
+      root.getAttribute("data-theme") ??
+      (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+    const next = current === "dark" ? "light" : "dark";
     root.setAttribute("data-theme", next);
     localStorage.setItem("theme", next);
   });

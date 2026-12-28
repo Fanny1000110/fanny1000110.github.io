@@ -9,7 +9,9 @@ lang: "fr"
 originalUrl: "http://fannyb.typepad.com/fannysworld/2015/12/soutenez-will.html"
 ---
 
-<div class="embed"><iframe src="https://www.youtube.com/embed/NFMdgSgEaVo" title="Contenu intégré" loading="lazy" allowfullscreen></iframe></div>
+*Cette vidéo n'est plus disponible.*
+
+<!-- <div class="embed"><iframe src="https://www.youtube.com/embed/NFMdgSgEaVo" title="Contenu intégré" loading="lazy" allowfullscreen></iframe></div> -->
 
 **Will est un garçon de 9 ans** qui ne se déplace qu’avec sa super bagnole d'enfer : son fauteuil roulant ! Cette série sera diffusée à la rentrée prochaine sur France 3.
 

@@ -1,0 +1,13 @@
+---
+import { LEGAL, SOCIAL } from "../consts";
+
+const linkedin = SOCIAL.find((s) => s.name === "linkedin");
+---
+
+{
+  LEGAL.email ? (
+    <a href={`mailto:${LEGAL.email}`}>{LEGAL.email}</a>
+  ) : (
+    <a href={linkedin?.url}>message sur LinkedIn</a>
+  )
+}

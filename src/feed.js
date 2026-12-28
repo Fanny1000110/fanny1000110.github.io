@@ -11,11 +11,12 @@ export async function feed(context) {
     title: SITE.title,
     description: SITE.description,
     site: context.site,
+    customData: "<language>fr</language>",
     items: posts.map((post) => ({
       title: post.data.title,
       description: post.data.description ?? post.data.summary,
       pubDate: post.data.date,
-      link: `/blog/${post.id}`,
+      link: `/blog/${post.id}/`,
     })),
   });
 }

@@ -7,7 +7,9 @@ lang: "fr"
 originalUrl: "http://fannyb.typepad.com/fannysworld/2006/09/wii_demo.html"
 ---
 
-<div class="embed"><iframe src="https://www.dailymotion.com/embed/video/xecir" title="Contenu intégré" loading="lazy" allowfullscreen></iframe></div>
+*Cette vidéo n'est plus disponible.*
+
+<!-- <div class="embed"><iframe src="https://www.dailymotion.com/embed/video/xecir" title="Contenu intégré" loading="lazy" allowfullscreen></iframe></div> -->
 
 [Wii demo](http://www.dailymotion.com/video/xecir_wii-demo)  
 Vidéo envoyée par [fannysparty](http://www.dailymotion.com/fannysparty)

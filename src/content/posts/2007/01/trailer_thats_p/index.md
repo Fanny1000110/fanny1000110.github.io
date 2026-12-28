@@ -7,7 +7,9 @@ lang: "fr"
 originalUrl: "http://fannyb.typepad.com/fannysworld/2007/01/trailer_thats_p.html"
 ---
 
-<div class="embed"><iframe src="https://www.dailymotion.com/embed/video/xyv1m" title="Contenu intégré" loading="lazy" allowfullscreen></iframe></div>
+*Cette vidéo n'est plus disponible.*
+
+<!-- <div class="embed"><iframe src="https://www.dailymotion.com/embed/video/xyv1m" title="Contenu intégré" loading="lazy" allowfullscreen></iframe></div> -->
 
 [Trailer That's Poker](http://www.dailymotion.com/video/xyv1m_trailer-thats-poker)  
 Vidéo envoyée par [fannysparty](http://www.dailymotion.com/fannysparty)

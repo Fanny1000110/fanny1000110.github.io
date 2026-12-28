@@ -17,6 +17,8 @@ Je dois donc nominer 3 candidats de moins de 35 ans de nationalité française o
 
 Ceux qui souhaitent y participer, envoyer vos dossiers :)
 
-<div class="embed"><iframe src="https://www.youtube.com/embed/3yQ_beqSFFY" title="Contenu intégré" loading="lazy" allowfullscreen></iframe></div>
+*Cette vidéo n'est plus disponible.*
+
+<!-- <div class="embed"><iframe src="https://www.youtube.com/embed/3yQ_beqSFFY" title="Contenu intégré" loading="lazy" allowfullscreen></iframe></div> -->
 
 [http://www.tr35france.com/influencers/](http://www.tr35france.com/influencers/)

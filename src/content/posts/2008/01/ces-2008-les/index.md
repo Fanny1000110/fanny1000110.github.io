@@ -7,7 +7,9 @@ lang: "fr"
 originalUrl: "http://fannyb.typepad.com/fannysworld/2008/01/ces-2008---les.html"
 ---
 
-<div class="embed"><iframe src="https://www.dailymotion.com/embed/video/x449i3" title="Contenu intégré" loading="lazy" allowfullscreen></iframe></div>
+*Cette vidéo n'est plus disponible.*
+
+<!-- <div class="embed"><iframe src="https://www.dailymotion.com/embed/video/x449i3" title="Contenu intégré" loading="lazy" allowfullscreen></iframe></div> -->
 
 [CES 2008 - Les Robots](http://www.dailymotion.com/video/x449i3_ces-2008-les-robots_tech)  
 Vidéo envoyée par [fannysparty](http://www.dailymotion.com/fannysparty)

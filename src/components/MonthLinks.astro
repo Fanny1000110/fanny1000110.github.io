@@ -13,7 +13,7 @@ const { months } = Astro.props;
     months.map(({ name, url, posts }) => (
       <li>
         <a href={url}>{name}</a>
-        <span class="archive-count">{posts.length}</span>
+        <span class="archive-count">({posts.length})</span>
       </li>
     ))
   }

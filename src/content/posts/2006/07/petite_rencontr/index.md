@@ -7,7 +7,9 @@ lang: "fr"
 originalUrl: "http://fannyb.typepad.com/fannysworld/2006/07/petite_rencontr.html"
 ---
 
-<div class="embed"><iframe src="https://www.dailymotion.com/embed/video/x856j" title="Contenu intégré" loading="lazy" allowfullscreen></iframe></div>
+*Cette vidéo n'est plus disponible.*
+
+<!-- <div class="embed"><iframe src="https://www.dailymotion.com/embed/video/x856j" title="Contenu intégré" loading="lazy" allowfullscreen></iframe></div> -->
 
 [petite rencontre en geeks](http://www.dailymotion.com/video/x856j_petite-rencontre-en-geeks)  
 Vidéo envoyée par [kuma](http://www.dailymotion.com/kuma)

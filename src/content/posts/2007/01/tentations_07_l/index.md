@@ -7,7 +7,9 @@ lang: "fr"
 originalUrl: "http://fannyb.typepad.com/fannysworld/2007/01/tentations_07_l.html"
 ---
 
-<div class="embed"><iframe src="https://www.dailymotion.com/embed/video/xzj9t" title="Contenu intégré" loading="lazy" allowfullscreen></iframe></div>
+*Cette vidéo n'est plus disponible.*
+
+<!-- <div class="embed"><iframe src="https://www.dailymotion.com/embed/video/xzj9t" title="Contenu intégré" loading="lazy" allowfullscreen></iframe></div> -->
 
 [Tentations 07 - la mode High Tech](http://www.dailymotion.com/video/xzj9t_tentations-07-la-mode-high-tech)  
 Vidéo envoyée par [fannysparty](http://www.dailymotion.com/fannysparty)

@@ -13,7 +13,9 @@ Une bien belle soirée au final pour le lancement des [nouveaux forfaits Illimit
 
 Je remercie aussi les partenaires qui ont offert les cadeaux du tirage au sort à savoir [Unibet](http://www.unibet.foot-bookmaker.com/unibet-poker.html) pour les coffrets de poker, [Bluetrek](http://www.bluetrek.com/products/index.htm) pour les 3 oreillettes bluetooth, [HTC pour le Touch](http://www.europe.htc.com/index.html?lang=fr) et [Samsung pour le i600](http://www.samsung.com/fr/products/mobilephone/business/sgh_i600lkaxef.asp). Grand merci aussi à [Manuel Angot](http://www.art-force-one.com/) qui à customisé le i600 ce qe m'a permi d'offrir un collector.
 
-<div class="embed"><iframe src="https://www.dailymotion.com/embed/video/x3giqx" title="Contenu intégré" loading="lazy" allowfullscreen></iframe></div>
+*Cette vidéo n'est plus disponible.*
+
+<!-- <div class="embed"><iframe src="https://www.dailymotion.com/embed/video/x3giqx" title="Contenu intégré" loading="lazy" allowfullscreen></iframe></div> -->
 
 **[FP SFR illimitics](http://www.dailymotion.com/video/x3giqx_fp-sfr-illimitics_music)**  
 *envoyé par [fannysparty](http://www.dailymotion.com/fannysparty)*

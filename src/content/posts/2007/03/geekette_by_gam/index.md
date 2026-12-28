@@ -7,7 +7,9 @@ lang: "fr"
 originalUrl: "http://fannyb.typepad.com/fannysworld/2007/03/geekette_by_gam.html"
 ---
 
-<div class="embed"><iframe src="https://www.dailymotion.com/embed/video/x1bye9" title="Contenu intégré" loading="lazy" allowfullscreen></iframe></div>
+*Cette vidéo n'est plus disponible.*
+
+<!-- <div class="embed"><iframe src="https://www.dailymotion.com/embed/video/x1bye9" title="Contenu intégré" loading="lazy" allowfullscreen></iframe></div> -->
 
 [Geekette by GameOne](http://www.dailymotion.com/video/x1bye9_geekette-by-gameone)  
 Vidéo envoyée par [marketingalternatif](http://www.dailymotion.com/marketingalternatif)

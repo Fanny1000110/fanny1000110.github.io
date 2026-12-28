@@ -7,7 +7,9 @@ lang: "fr"
 originalUrl: "http://fannyb.typepad.com/fannysworld/2007/01/et_merde_jen_ve.html"
 ---
 
-<div class="embed"><iframe src="https://www.youtube.com/embed/SAY7TqAm4Vs" title="Contenu intégré" loading="lazy" allowfullscreen></iframe></div>
+*Cette vidéo n'est plus disponible.*
+
+<!-- <div class="embed"><iframe src="https://www.youtube.com/embed/SAY7TqAm4Vs" title="Contenu intégré" loading="lazy" allowfullscreen></iframe></div> -->
 
 <div class="embed"><iframe src="https://www.youtube.com/embed/RQWQKPJiqkY" title="Contenu intégré" loading="lazy" allowfullscreen></iframe></div>
 

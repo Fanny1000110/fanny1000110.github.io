@@ -25,7 +25,12 @@ const MAX_WIDTH = 1600;
 const IMAGE_EXT = /(\.(jpe?g?|png|gif|bmp)|(^|\/)[^./]+)$/i;
 // Services whose markup only works inside a dead widget or a private session.
 const JUNK_HOSTS = /(^|\.)(slide\.com|mail\.google\.com|gstatic\.com|googleusercontent\.com)$/;
-const LIVE_IFRAMES = /(^|\.)(bfmtv\.com|radiovillageinnovation\.com)$/;
+// Players that no longer have the video or show, and what to say instead.
+const DEAD_PLAYERS = { "www.bfmtv.com": "vidéo", "radiovillageinnovation.com": "émission" };
+// YouTube, Dailymotion and Vimeo videos that were gone in December 2026.
+const DEAD_VIDEOS = new Set(
+  JSON.parse(await fs.readFile(new URL("dead-videos.json", import.meta.url), "utf8")),
+);
 
 const report = {
   "Missing images": [],
@@ -323,7 +328,7 @@ function convert(post, postIds) {
       }
     }
     if (!player && el.nodeName === "IFRAME")
-      player = urls.find((u) => LIVE_IFRAMES.test(hostOf(u)))?.replace(/^http:/, "https:");
+      player = urls.find((u) => DEAD_PLAYERS[hostOf(u)]);
 
     let replacement;
     if (player) {
@@ -388,9 +393,9 @@ function convert(post, postIds) {
     if (hostOf(href) !== BLOG_HOST) continue;
     const target = postIds.get(normUrl(href).replace(/[?#].*$/, ""));
     const file = resolveMedia(href);
-    if (target) a.setAttribute("href", `/blog/${target}`);
+    if (target) a.setAttribute("href", `/blog/${target}/`);
     else if (/^fannyb\.typepad\.com(\/fannysworld)?\/?$/.test(normUrl(href)))
-      a.setAttribute("href", "/blog");
+      a.setAttribute("href", "/blog/");
     else if (hasImage && (!file || IMAGE_EXT.test(file))) unwrap(a);
     else if (file) a.setAttribute("href", `/blog/${id}/${addMedia(file, false)}`);
     else {
@@ -404,8 +409,14 @@ function convert(post, postIds) {
   const markdown = turndown
     .turndown(body)
     .replace(/[ \t]*EMBEDTOKEN(\d+)X[ \t]*/g, (_, i) => {
+      const gone =
+        DEAD_PLAYERS[hostOf(embeds[i])] ?? (DEAD_VIDEOS.has(embeds[i].split("/").pop()) && "vidéo");
       const src = embeds[i].replace(/&/g, "&amp;").replace(/"/g, "&quot;");
-      return `\n\n<div class="embed"><iframe src="${src}" title="Contenu intégré" loading="lazy" allowfullscreen></iframe></div>\n\n`;
+      const player = `<div class="embed"><iframe src="${src}" title="Contenu intégré" loading="lazy" allowfullscreen></iframe></div>`;
+      // Keep the code of dead players in a comment, in case the video comes back.
+      return gone
+        ? `\n\n*Cette ${gone} n'est plus disponible.*\n\n<!-- ${player} -->\n\n`
+        : `\n\n${player}\n\n`;
     })
     .split("\n")
     .map((l) => (/^[\s\u00a0]*$/.test(l) ? "" : l))

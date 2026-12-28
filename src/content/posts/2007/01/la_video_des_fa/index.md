@@ -7,7 +7,9 @@ lang: "fr"
 originalUrl: "http://fannyb.typepad.com/fannysworld/2007/01/la_video_des_fa.html"
 ---
 
-<div class="embed"><iframe src="https://www.dailymotion.com/embed/video/x10qwe" title="Contenu intégré" loading="lazy" allowfullscreen></iframe></div>
+*Cette vidéo n'est plus disponible.*
+
+<!-- <div class="embed"><iframe src="https://www.dailymotion.com/embed/video/x10qwe" title="Contenu intégré" loading="lazy" allowfullscreen></iframe></div> -->
 
 [La video des FabFour](http://www.dailymotion.com/video/x10qwe_la-video-des-fabfour)  
 Vidéo envoyée par [fannysparty](http://www.dailymotion.com/fannysparty)

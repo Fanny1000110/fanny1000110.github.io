@@ -7,7 +7,9 @@ lang: "fr"
 originalUrl: "http://fannyb.typepad.com/fannysworld/2007/10/hard-life.html"
 ---
 
-<div class="embed"><iframe src="https://www.dailymotion.com/embed/video/x38w5s" title="Contenu intégré" loading="lazy" allowfullscreen></iframe></div>
+*Cette vidéo n'est plus disponible.*
+
+<!-- <div class="embed"><iframe src="https://www.dailymotion.com/embed/video/x38w5s" title="Contenu intégré" loading="lazy" allowfullscreen></iframe></div> -->
 
 [Hard Life](http://www.dailymotion.com/video/x38w5s_hard-life_videogames)  
 Vidéo envoyée par [fannysparty](http://www.dailymotion.com/fannysparty)

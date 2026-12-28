@@ -9,7 +9,7 @@ lang: "fr"
 originalUrl: "http://fannyb.typepad.com/fannysworld/2011/05/je-ne-sais-pas-danser-non-plus.html"
 ---
 
-Bon, la semaine dernière je tentais de percer dans la chanson avec TomTom ([http://fannyb.typepad.com/fannysworld/2011/05/break-free.html](/blog/2011/05/break-free))... Là on a voulu me voir en danseuse... Le résultat est aussi pathétique... mais pour la bonne cause !!!
+Bon, la semaine dernière je tentais de percer dans la chanson avec TomTom ([http://fannyb.typepad.com/fannysworld/2011/05/break-free.html](/blog/2011/05/break-free/))... Là on a voulu me voir en danseuse... Le résultat est aussi pathétique... mais pour la bonne cause !!!
 
 Des chanteurs et des blogueurs ont ensemble et pour la première fois dansé dans un clip qui symbolise le soutien du Stade de France au projet caritatif « **[We Like The World](http://www.facebook.com/weliketheworld?sk=wall)** » et annonce son concert « **Nuit Africaine** » du samedi 11 juin 2001. 
 

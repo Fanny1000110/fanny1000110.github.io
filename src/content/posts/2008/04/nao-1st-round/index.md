@@ -7,7 +7,9 @@ lang: "fr"
 originalUrl: "http://fannyb.typepad.com/fannysworld/2008/04/nao-1st-round.html"
 ---
 
-<div class="embed"><iframe src="https://www.dailymotion.com/embed/video/x4x064" title="Contenu intégré" loading="lazy" allowfullscreen></iframe></div>
+*Cette vidéo n'est plus disponible.*
+
+<!-- <div class="embed"><iframe src="https://www.dailymotion.com/embed/video/x4x064" title="Contenu intégré" loading="lazy" allowfullscreen></iframe></div> -->
 
 [NAO 1st round](http://www.dailymotion.com/video/x4x064_nao-1st-round_tech)  
 Vidéo envoyée par [Aldebaran-Videos](http://www.dailymotion.com/Aldebaran-Videos)

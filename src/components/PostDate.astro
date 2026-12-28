@@ -8,9 +8,9 @@ interface Props {
 // The month and the year link to their archive pages.
 const { date } = Astro.props;
 const [year, month] = date.toISOString().split("-");
-const [monthName, day] = formatDate(date).split(/[ ,]+/);
+const [day, monthName] = formatDate(date).split(" ");
 ---
 
 <time datetime={date.toISOString()}
-  ><a href={`/blog/${year}/${month}`}>{monthName}</a> {day}, <a href={`/blog/${year}`}>{year}</a></time
+  >{day === "1" ? "1er" : day} <a href={`/blog/${year}/${month}/`}>{monthName}</a> <a href={`/blog/${year}/`}>{year}</a></time
 >

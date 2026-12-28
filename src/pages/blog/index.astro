@@ -7,10 +7,10 @@ const posts = await getPublishedPosts();
 ---
 
 <BaseLayout
-  title="Posts"
-  description="All blog posts"
+  title="Articles"
+  description="Tous les articles du blog"
 >
-  <h1>Posts</h1>
+  <h1>Articles</h1>
   <PostList
     posts={posts.slice(0, POSTS_PER_PAGE)}
     page={1}
