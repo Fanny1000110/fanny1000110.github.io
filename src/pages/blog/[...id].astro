@@ -1,0 +1,47 @@
+---
+import { render } from "astro:content";
+import type { GetStaticPaths } from "astro";
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import PostDate from "../../components/PostDate.astro";
+import { getPublishedPosts, tagSlug } from "../../lib/posts";
+
+export const getStaticPaths = (async () => {
+  const posts = await getPublishedPosts();
+  return posts.map((post) => ({
+    params: { id: post.id },
+    props: { post },
+  }));
+}) satisfies GetStaticPaths;
+
+const { post } = Astro.props;
+const { Content } = await render(post);
+---
+
+<BaseLayout
+  title={post.data.title}
+  description={post.data.description ?? post.data.summary}
+  ogType="article"
+  publishedDate={post.data.date}
+>
+  <article data-pagefind-body lang={post.data.lang}>
+    <h1 class="post-title">{post.data.title}</h1>
+    <div class="post-meta">
+      <PostDate date={post.data.date} />
+      {post.data.author && <span>{post.data.author}</span>}
+      {post.data.category && <span>{post.data.category}</span>}
+    </div>
+    <div class="post-content">
+      <Content />
+    </div>
+    {
+      post.data.tags.length > 0 && (
+        <ul class="post-tags" aria-label="Tags">
+          {post.data.tags.map((tag) => {
+            const slug = tagSlug(tag);
+            return <li>{slug ? <a href={`/tags/${slug}`}>{tag}</a> : tag}</li>;
+          })}
+        </ul>
+      )
+    }
+  </article>
+</BaseLayout>

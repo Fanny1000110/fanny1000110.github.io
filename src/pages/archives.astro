@@ -1,0 +1,22 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import MonthLinks from "../components/MonthLinks.astro";
+import { getArchive } from "../lib/posts";
+
+const years = await getArchive();
+---
+
+<BaseLayout title="Archives" description="Every post, by year and month">
+  <h1>Archives</h1>
+  {
+    years.map(({ year, count, months }) => (
+      <section class="archive-row">
+        <h2>
+          <a href={`/blog/${year}`}>{year}</a>
+          <span class="archive-count">{count}</span>
+        </h2>
+        <MonthLinks months={months} />
+      </section>
+    ))
+  }
+</BaseLayout>

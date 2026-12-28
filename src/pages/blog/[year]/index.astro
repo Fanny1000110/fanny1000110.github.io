@@ -1,0 +1,46 @@
+---
+import type { GetStaticPaths } from "astro";
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import MonthLinks from "../../../components/MonthLinks.astro";
+import { formatDay, getArchive } from "../../../lib/posts";
+
+export const getStaticPaths = (async () => {
+  const years = await getArchive();
+  return years.map((entry, i) => ({
+    params: { year: entry.year },
+    props: { ...entry, newer: years[i - 1]?.year, older: years[i + 1]?.year },
+  }));
+}) satisfies GetStaticPaths;
+
+const { year, count, months, newer, older } = Astro.props;
+---
+
+<BaseLayout title={`Posts from ${year}`} description={`All blog posts from ${year}`}>
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="/blog">Blog</a> › <a href="/archives">Archives</a> › <span aria-current="page">{year}</span>
+  </nav>
+  <h1>{year} <span class="archive-count">{count}</span></h1>
+  <MonthLinks months={months} />
+  {
+    months.toReversed().map(({ name, url, posts }) => (
+      <section class="archive-month">
+        <h2>
+          <a href={url}>{name}</a>
+          <span class="archive-count">{posts.length}</span>
+        </h2>
+        <ul>
+          {posts.map(({ id, data }) => (
+            <li>
+              <time datetime={data.date.toISOString()}>{formatDay(data.date)}</time>
+              <a href={`/blog/${id}`} lang={data.lang}>{data.title}</a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    ))
+  }
+  <nav class="pagination" aria-label="Other years">
+    {newer && <a href={`/blog/${newer}`} rel="prev">← {newer}</a>}
+    {older && <a href={`/blog/${older}`} rel="next">{older} →</a>}
+  </nav>
+</BaseLayout>

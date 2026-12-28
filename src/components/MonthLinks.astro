@@ -1,0 +1,20 @@
+---
+import type { getArchive } from "../lib/posts";
+
+interface Props {
+  months: Awaited<ReturnType<typeof getArchive>>[number]["months"];
+}
+
+const { months } = Astro.props;
+---
+
+<ul class="month-links">
+  {
+    months.map(({ name, url, posts }) => (
+      <li>
+        <a href={url}>{name}</a>
+        <span class="archive-count">{posts.length}</span>
+      </li>
+    ))
+  }
+</ul>

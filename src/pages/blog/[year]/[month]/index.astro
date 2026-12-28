@@ -1,0 +1,31 @@
+---
+import type { GetStaticPaths } from "astro";
+import BaseLayout from "../../../../layouts/BaseLayout.astro";
+import PostList from "../../../../components/PostList.astro";
+import { getArchive } from "../../../../lib/posts";
+
+export const getStaticPaths = (async () => {
+  const months = (await getArchive()).flatMap(({ year, months }) =>
+    months.toReversed().map((entry) => ({ ...entry, year })),
+  );
+  return months.map((entry, i) => ({
+    params: { year: entry.year, month: entry.month },
+    // Months without posts are skipped.
+    props: { ...entry, newer: months[i - 1], older: months[i + 1] },
+  }));
+}) satisfies GetStaticPaths;
+
+const { year, name, posts, newer, older } = Astro.props;
+---
+
+<BaseLayout title={`${name} ${year}`} description={`Blog posts from ${name} ${year}`}>
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="/blog">Blog</a> › <a href={`/blog/${year}`}>{year}</a> › <span aria-current="page">{name}</span>
+  </nav>
+  <h1>{name} {year} <span class="archive-count">{posts.length}</span></h1>
+  <PostList posts={posts} />
+  <nav class="pagination" aria-label="Other months">
+    {newer && <a href={newer.url} rel="prev">← {newer.name} {newer.year}</a>}
+    {older && <a href={older.url} rel="next">{older.name} {older.year} →</a>}
+  </nav>
+</BaseLayout>

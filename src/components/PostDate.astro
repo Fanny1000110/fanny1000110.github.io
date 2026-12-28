@@ -1,0 +1,16 @@
+---
+import { formatDate } from "../lib/posts";
+
+interface Props {
+  date: Date;
+}
+
+// The month and the year link to their archive pages.
+const { date } = Astro.props;
+const [year, month] = date.toISOString().split("-");
+const [monthName, day] = formatDate(date).split(/[ ,]+/);
+---
+
+<time datetime={date.toISOString()}
+  ><a href={`/blog/${year}/${month}`}>{monthName}</a> {day}, <a href={`/blog/${year}`}>{year}</a></time
+>

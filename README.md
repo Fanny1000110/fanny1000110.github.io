@@ -1,4 +1,26 @@
 # fanny1000110.github.io
-New Website 2026
 
-Coming soon...
+Fanny Bouton's personal website, running on [fanny1000110.github.io](https://fanny1000110.github.io/).
+Built with [Astro](https://astro.build/) and [Pagefind](https://pagefind.app/) for search, hosted on GitHub Pages.
+
+## Development
+
+```sh
+npm install
+npm run dev      # local dev server
+npm run build    # type-check and build to dist/
+npm run preview  # serve the production build
+```
+
+## Editing
+
+- Site title, menu, social links: `src/consts.ts`
+- Blog posts: add `src/content/posts/YYYY/MM/slug/index.md`, with its images next to it (`![alt](./photo.webp)`).
+  Link to other files such as videos with `/blog/YYYY/MM/slug/file.ext`. `draft: true` hides a post from the site.
+- 2004–2018 posts were imported from Typepad by `scripts/import-typepad.mjs`. Running it again with `--force` overwrites any edits to them.
+- About and Links pages: `src/pages/about.astro`, `src/pages/links.astro`
+
+## Deployment
+
+Every push to `main` builds, tags and publishes the site (`.github/workflows/deploy.yml`).
+This requires **Settings → Pages → Source** to be set to **GitHub Actions**.
