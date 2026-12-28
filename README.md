@@ -1,6 +1,6 @@
 # fanny1000110.github.io
 
-Fanny Bouton's personal website, running on [fanny1000110.github.io](https://fanny1000110.github.io/).
+Fanny Bouton's personal website, running on [www.fannysparty.com](https://www.fannysparty.com/).
 Built with [Astro](https://astro.build/) and [Pagefind](https://pagefind.app/) for search, hosted on GitHub Pages.
 
 ## Development

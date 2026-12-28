@@ -6,7 +6,7 @@ import sitemap from "@astrojs/sitemap";
 import pagefind from "astro-pagefind";
 import { videoEmbeds } from "./src/lib/video-embeds.mjs";
 
-const site = "https://fanny1000110.github.io";
+const site = "https://www.fannysparty.com";
 
 // Last change of each post, for the sitemap.
 const lastmod = new Map(

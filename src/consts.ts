@@ -1,6 +1,6 @@
 export const SITE = {
   title: "Fanny Bouton",
-  url: "https://fanny1000110.github.io",
+  url: "https://www.fannysparty.com",
   description: "Le site personnel de Fanny Bouton",
   author: "Fanny Bouton",
   // Google Analytics measurement ID (G-XXXXXXXXXX). Leave empty to disable.

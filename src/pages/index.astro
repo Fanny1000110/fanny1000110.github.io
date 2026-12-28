@@ -1,6 +1,4 @@
 ---
-import { Image } from "astro:assets";
-import logo from "../assets/logo.png";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import SocialIcons from "../components/SocialIcons.astro";
 import { HOME_INFO } from "../consts";
@@ -9,13 +7,12 @@ import { person, website } from "../lib/seo";
 
 <BaseLayout jsonLd={[website, person]}>
   <section class="profile">
-    <Image
-      src={logo}
+    <img
+      src="/logo.svg"
       alt="Approved by Fanny"
-      width={230}
-      widths={[230, 460]}
-      sizes="230px"
-      priority
+      width="230"
+      height="240"
+      fetchpriority="high"
       class="profile-logo"
     />
     <h1>{HOME_INFO.title}</h1>

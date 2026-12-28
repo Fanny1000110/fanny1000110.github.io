@@ -11,10 +11,12 @@
   /* Follow the system, unless the visitor picked a theme with the toggle. */
   color-scheme: light dark;
 
-  /* Accent: the red of the logo, lightened on dark to stay readable. */
-  --accent: light-dark(#d90419, #ff5f6b);
-  --accent-soft: light-dark(#fdecee, #35191d);
-  --on-accent: light-dark(#fff, #1a0a0c);
+  /* Accent: the exact red of the dress on the logo. Links at
+     rest use --accent-text, lighter on dark, where that red is hard to read.
+     Hovered elements always use the exact red. */
+  --accent: #e2041b;
+  --accent-text: light-dark(var(--accent), #ff5f6b);
+  --on-accent: #fff;
 
   --background: light-dark(#fff, #161618);
   --surface: light-dark(#f7f7f8, #1f1f22);
@@ -90,9 +92,13 @@ h1 {
 }
 
 a {
-  color: var(--accent);
+  color: var(--accent-text);
   text-decoration: none;
   transition: color var(--transition);
+}
+
+a:hover:where(:not(.button)) {
+  color: var(--accent);
 }
 
 a:hover {
@@ -139,17 +145,21 @@ main {
   border: 0;
   border-radius: 999px;
   cursor: pointer;
-  transition: opacity var(--transition);
+  transition: box-shadow var(--transition);
 }
 
 .button:hover {
-  opacity: 0.88;
+  box-shadow: 0 0 0 2px var(--accent);
 }
 
 /* A button that reads as a link. */
+.link-button:hover {
+  color: var(--accent);
+}
+
 .link-button {
   padding: 0;
-  color: var(--accent);
+  color: var(--accent-text);
   font: inherit;
   text-decoration: underline;
   text-underline-offset: 3px;
@@ -172,19 +182,14 @@ main {
   gap: 8px var(--gap);
   max-width: calc(var(--max-width) + var(--gap) * 2);
   margin-inline: auto;
-  padding: 14px var(--gap);
+  padding: 10px var(--gap);
 }
 
-.nav .logo {
-  color: var(--text);
-  font-size: 22px;
-  font-weight: 700;
-  letter-spacing: -0.015em;
-}
-
-.nav .logo:hover {
-  color: var(--accent);
-  text-decoration: none;
+.nav .logo img {
+  display: block;
+  width: 52px;
+  height: 52px;
+  border-radius: 0;
 }
 
 .nav-links {
@@ -216,6 +221,10 @@ main {
 .nav-links a[aria-current="page"] {
   color: var(--text);
   border-bottom-color: var(--accent);
+}
+
+.nav-links a[aria-current="page"]:hover {
+  color: var(--accent);
 }
 
 .theme-toggle {
@@ -364,6 +373,7 @@ main {
 }
 
 .post-content a:hover {
+  color: var(--accent);
   text-decoration-thickness: 2px;
 }
 
@@ -455,8 +465,8 @@ main {
 }
 
 .post-tags a:hover {
-  color: var(--accent);
-  background: var(--accent-soft);
+  color: var(--on-accent);
+  background: var(--accent);
   text-decoration: none;
 }
 
@@ -544,7 +554,7 @@ main {
   --pf-border-focus: var(--accent);
   --pf-border-radius: var(--radius);
   --pf-hover: var(--surface);
-  --pf-mark: var(--accent);
+  --pf-mark: var(--accent-text);
   --pf-outline-focus: var(--accent);
   --pf-input-height: 48px;
   --pf-searchbox-max-width: 100%;
