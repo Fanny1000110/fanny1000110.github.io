@@ -1,27 +1,30 @@
 ---
 ---
 
-<button
-  class="theme-toggle"
-  id="theme-toggle"
-  aria-label="Changer de thème"
-  title="Thème clair ou sombre"
->
+<label class="theme-toggle" title="Thème clair ou sombre">
+  <input type="checkbox" id="theme-toggle" aria-label="Mode sombre" />
   <svg viewBox="0 0 24 24" aria-hidden="true">
     <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"></circle>
     <path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"></path>
   </svg>
-</button>
+</label>
 
 <script>
-  const btn = document.getElementById("theme-toggle");
-  btn?.addEventListener("click", () => {
+  // La case à cocher fonctionne en CSS, même lorsque JavaScript est désactivé.
+  const toggle = document.querySelector<HTMLInputElement>("#theme-toggle");
+  if (toggle) {
     const root = document.documentElement;
-    const current =
-      root.getAttribute("data-theme") ??
-      (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
-    const next = current === "dark" ? "light" : "dark";
-    root.setAttribute("data-theme", next);
-    localStorage.setItem("theme", next);
-  });
+    const system = window.matchMedia("(prefers-color-scheme: dark)");
+    const saved = root.getAttribute("data-theme");
+    toggle.checked = saved ? saved === "dark" : system.matches;
+    toggle.addEventListener("change", () => {
+      const next = toggle.checked ? "dark" : "light";
+      root.setAttribute("data-theme", next);
+      // Certains lecteurs de fichiers locaux interdisent le stockage.
+      try { localStorage.setItem("theme", next); } catch { /* Le thème reste actif. */ }
+    });
+    system.addEventListener("change", (event) => {
+      if (!root.hasAttribute("data-theme")) toggle.checked = event.matches;
+    });
+  }
 </script>

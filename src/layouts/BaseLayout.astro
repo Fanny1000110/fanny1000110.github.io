@@ -109,8 +109,11 @@ const copyrightYears = firstYear < year ? `${firstYear}–${year}` : year;
 
     <!-- Apply the visitor's own choice of theme before paint; the CSS follows the system otherwise. -->
     <script is:inline>
-      const theme = localStorage.getItem("theme");
-      if (theme) document.documentElement.setAttribute("data-theme", theme);
+      // Le stockage peut être bloqué dans un aperçu ou en navigation privée.
+      try {
+        const theme = localStorage.getItem("theme");
+        if (theme === "light" || theme === "dark") document.documentElement.setAttribute("data-theme", theme);
+      } catch { /* Le thème du système sera utilisé. */ }
     </script>
 
     <!-- Google Analytics, loaded with the visitor's consent (see ConsentBanner) once the page is idle. -->

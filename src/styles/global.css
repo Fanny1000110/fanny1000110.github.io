@@ -49,6 +49,30 @@
   color-scheme: dark;
 }
 
+/* La case à cocher pilote le thème sans script ; les couleurs explicites
+   fonctionnent également si le navigateur ne gère pas light-dark(). */
+:root:has(#theme-toggle:not(:checked)) {
+  color-scheme: light;
+  --accent-text: var(--accent);
+  --background: #fff;
+  --surface: #f7f7f8;
+  --text: #1c1c1f;
+  --text-muted: #66666e;
+  --border: #e9e9ec;
+  --logo-outline: transparent;
+}
+
+:root:has(#theme-toggle:checked) {
+  color-scheme: dark;
+  --accent-text: #ff5f6b;
+  --background: #161618;
+  --surface: #1f1f22;
+  --text: #e9e9ec;
+  --text-muted: #a0a0a9;
+  --border: #2d2d32;
+  --logo-outline: #fff;
+}
+
 /* Base
    ========================================================================== */
 * {
@@ -185,11 +209,16 @@ main {
   padding: 10px var(--gap);
 }
 
+/* Le logo de navigation reprend le visuel intégral, sans déformation. */
 .nav .logo img {
   display: block;
-  width: 52px;
-  height: 52px;
+  width: 60px;
+  height: auto;
   border-radius: 0;
+  filter: drop-shadow(1px 0 0 var(--logo-outline))
+    drop-shadow(-1px 0 0 var(--logo-outline))
+    drop-shadow(0 1px 0 var(--logo-outline))
+    drop-shadow(0 -1px 0 var(--logo-outline));
 }
 
 .nav-links {
@@ -235,6 +264,22 @@ main {
   border: 0;
   cursor: pointer;
   transition: color var(--transition);
+}
+
+/* L'entrée native reste accessible au clavier et aux lecteurs d'écran. */
+.theme-toggle input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: 0;
+  opacity: 0;
+  clip-path: inset(50%);
+}
+
+.theme-toggle:focus-within {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 4px;
 }
 
 .theme-toggle:hover {
