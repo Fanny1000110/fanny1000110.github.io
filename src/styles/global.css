@@ -439,6 +439,24 @@ main {
   border-radius: var(--radius);
 }
 
+/* Les visuels locaux restent visibles avant le consentement au lecteur externe. */
+.sc-poster, .sc-preview {
+  display: block;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  width: 100%;
+}
+.sc-preview { max-width: 440px; margin-bottom: 16px; }
+.sc-poster img, .sc-preview img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
 .post-content .embed p {
   max-width: 420px;
   margin: 0;

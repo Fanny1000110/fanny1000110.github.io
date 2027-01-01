@@ -14,8 +14,15 @@ const pageUrl = (n: number) => (n === 1 ? "/blog/" : `/blog/page/${n}/`);
 ---
 
 {
-  posts.map(({ id, data }) => (
+  posts.map(({ id, data, body }) => {
+    const video = id.includes("/silicon-carne-") && body?.match(/youtube\.com\/embed\/([A-Za-z0-9_-]{11})/)?.[1];
+    return (
     <article class="post-entry">
+      {video && (
+        <a class="sc-preview" href={`/blog/${id}/`} aria-label={data.title}>
+          <img src={`/silicon-carne/${video}.jpg`} alt="" loading="lazy" width="640" height="360" />
+        </a>
+      )}
       <h2>
         <a href={`/blog/${id}/`} lang={data.lang}>{data.title}</a>
       </h2>

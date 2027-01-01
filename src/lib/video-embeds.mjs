@@ -1,3 +1,4 @@
+import { existsSync } from "node:fs";
 // Replaces the video players of posts with a placeholder that contacts nobody.
 // src/components/ConsentBanner.astro loads the real player once the visitor agrees.
 
@@ -15,8 +16,14 @@ function placeholder(src) {
   if (service?.name === "YouTube") url.hostname = "www.youtube-nocookie.com";
   const page = service ? service.page + url.pathname.split("/").pop() : url.href;
   const attr = (/** @type {string} */ s) => s.replaceAll("&", "&amp;").replaceAll('"', "&quot;");
+  // La vignette locale disparaît quand le lecteur prend sa place.
+  const id = service?.name === "YouTube" && url.pathname.match(/^\/embed\/([A-Za-z0-9_-]{11})$/)?.[1];
+  const poster = id && existsSync(`public/silicon-carne/${id}.jpg`)
+    ? `<button type="button" class="sc-poster" aria-label="Charger cette vidéo YouTube" data-embed-load><img loading="lazy" src="/silicon-carne/${id}.jpg" alt="" width="640" height="360"></button>`
+    : "";
   return (
     `<div class="embed" data-src="${attr(url.href)}" data-title="Vidéo ${name}" data-pagefind-ignore>` +
+    poster +
     `<p>Cette vidéo est hébergée par ${name}, qui peut déposer des cookies et recevoir votre adresse IP.</p>` +
     `<button type="button" class="button" data-embed-load>Lire la vidéo</button>` +
     `<a href="${attr(page)}" target="_blank" rel="noopener noreferrer">Voir sur ${name}</a>` +
