@@ -17,9 +17,14 @@ function placeholder(src) {
   const page = service ? service.page + url.pathname.split("/").pop() : url.href;
   const attr = (/** @type {string} */ s) => s.replaceAll("&", "&amp;").replaceAll('"', "&quot;");
   // La vignette locale disparaît quand le lecteur prend sa place.
-  const id = service?.name === "YouTube" && url.pathname.match(/^\/embed\/([A-Za-z0-9_-]{11})$/)?.[1];
-  const poster = id && existsSync(`public/silicon-carne/${id}.jpg`)
-    ? `<button type="button" class="sc-poster" aria-label="Charger cette vidéo YouTube" data-embed-load><img loading="lazy" src="/silicon-carne/${id}.jpg" alt="" width="640" height="360"></button>`
+  const id = name === "YouTube"
+    ? url.pathname.match(/^\/embed\/([A-Za-z0-9_-]{11})$/)?.[1]
+    : name === "Dailymotion" && url.pathname.match(/^\/embed\/video\/([A-Za-z0-9]+)$/)?.[1];
+  const folder = id && ["bfm-business", "silicon-carne"].find((dir) =>
+    existsSync(`public/${dir}/${id}.jpg`)
+  );
+  const poster = folder
+    ? `<button type="button" class="sc-poster" aria-label="Charger cette vidéo ${name}" data-embed-load><img loading="lazy" src="/${folder}/${id}.jpg" alt="" width="640" height="360"></button>`
     : "";
   return (
     `<div class="embed" data-src="${attr(url.href)}" data-title="Vidéo ${name}" data-pagefind-ignore>` +
