@@ -18,7 +18,7 @@ const entries = posts.map(({ id, data, body }) => ({
   video: id.includes("/silicon-carne-")
     ? body?.match(/youtube\.com\/embed\/([A-Za-z0-9_-]{11})/)?.[1]
     : id.includes("/bfm-")
-      ? body?.match(/(?:youtube\.com\/embed|dailymotion\.com\/embed\/video)\/([A-Za-z0-9_-]+)/)?.[1]
+      ? body?.match(/(?:youtube\.com\/embed|dailymotion\.com\/embed\/video|bfm-business)\/([A-Za-z0-9_-]+)/)?.[1]
       : undefined,
 }));
 ---

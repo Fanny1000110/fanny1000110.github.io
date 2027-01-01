@@ -12,6 +12,9 @@ Vous avez une idée d’objet connecté. Comment passer du premier prototype à 
 
 Sur le plateau de Frédéric Simottel, j’ai retrouvé Thomas Serval et Stéphane Zibi. Thomas nous a présenté BeConnect, la plateforme de Baracoda. Et dès la première minute, un petit clin d’œil au travail de notre équipe quantique chez OVHcloud !
 
-<div class="embed"><iframe src="https://www.dailymotion.com/embed/video/xa0qehi" title="BFM Business — De l’idée à l’objet connecté" loading="lazy" allowfullscreen></iframe></div>
-
-[Voir le replay sur Dailymotion](https://www.dailymotion.com/video/xa0qehi)
+<div class="embed" data-pagefind-ignore>
+  <a class="sc-poster" href="https://www.dailymotion.com/video/xa0qehi" target="_blank" rel="noopener noreferrer">
+    <img src="/bfm-business/xa0qehi.jpg" width="426" height="240" alt="" loading="lazy">
+    ▶ Voir le replay sur Dailymotion (nouvel onglet)
+  </a>
+</div>

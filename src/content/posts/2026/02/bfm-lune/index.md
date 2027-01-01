@@ -12,6 +12,9 @@ J’ai à peine eu le temps de m’habituer à l’idée de partir sur Mars qu�
 
 Avec Frédéric Simottel et Enguérand Renault, on a débriefé ce changement de priorité au micro de François Sorel. Pour une fois, le détour est plus court que le trajet initial…
 
-<div class="embed"><iframe src="https://www.dailymotion.com/embed/video/x9zl7vi" title="BFM Business — Elon Musk préfère la Lune à Mars ?" loading="lazy" allowfullscreen></iframe></div>
-
-[Voir le replay sur Dailymotion](https://www.dailymotion.com/video/x9zl7vi)
+<div class="embed" data-pagefind-ignore>
+  <a class="sc-poster" href="https://www.dailymotion.com/video/x9zl7vi" target="_blank" rel="noopener noreferrer">
+    <img src="/bfm-business/x9zl7vi.jpg" width="426" height="240" alt="" loading="lazy">
+    ▶ Voir le replay sur Dailymotion (nouvel onglet)
+  </a>
+</div>
