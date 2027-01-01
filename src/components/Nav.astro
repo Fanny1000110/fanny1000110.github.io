@@ -10,10 +10,12 @@ function isCurrent(url: string): boolean {
 }
 ---
 
-<nav class="nav">
-  <a href="/" class="logo">
-    <img src="/logo.svg" alt={SITE.title} width="230" height="240" />
-  </a>
+<nav class:list={["nav", { "nav-home": path === "/" }]}>
+  {path !== "/" && (
+    <a href="/" class="logo">
+      <img src="/fanny-robe.png" alt={SITE.title} width="459" height="480" />
+    </a>
+  )}
   <ul class="nav-links">
     {
       NAV.map((item) => (
@@ -30,3 +32,18 @@ function isCurrent(url: string): boolean {
   </ul>
   <ThemeToggle />
 </nav>
+
+<style>
+  /* Sur l’accueil, le menu et le sélecteur de thème partagent la même ligne. */
+  .nav-home .nav-links {
+    flex: 1;
+    min-width: 0;
+    margin: 0;
+    order: 0;
+    width: auto;
+  }
+  @media (max-width: 600px) {
+    .nav-home { column-gap: 8px; }
+    .nav-home .nav-links { justify-content: flex-start; gap: 2px 12px; }
+  }
+</style>

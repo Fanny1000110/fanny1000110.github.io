@@ -1,10 +1,128 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
+import SocialIcons from "../components/SocialIcons.astro";
+import { person, website } from "../lib/seo";
+import { getPublishedPosts } from "../lib/posts";
+
+// Les chiffres des archives restent synchronisés avec les articles publiés.
+const posts = await getPublishedPosts();
+const archiveCount = new Intl.NumberFormat("fr-FR").format(posts.length);
+const firstYear = posts.at(-1)?.data.date.getUTCFullYear() ?? 2004;
 ---
 
-<BaseLayout title="À propos" description="À propos de Fanny Bouton">
-  <article data-pagefind-body>
-    <h1>À propos</h1>
-    <p>Bientôt en ligne…</p>
-  </article>
+<BaseLayout title="À propos" description="Fanny Bouton, Geekette Forever. Blog, médias, innovation et archives de Fanny's Party." jsonLd={[website, person]}>
+  <div class="home-v1">
+    <section class="home-hero" aria-labelledby="home-title" data-pagefind-body>
+      <div class="hero-copy">
+        <h1 id="home-title">Fanny Bouton<span class="name-dot">.</span></h1>
+        <p class="hero-tagline">Geekette Forever<span class="name-dot">.</span></p>
+        <p class="hero-intro">Des premiers blogs à l’informatique quantique, en passant par les jeux vidéo, les médias et l’intelligence artificielle, cela fait plus de 25 ans que j’explore les technologies qui façonnent notre futur.</p>
+        <p class="hero-intro">J’aime comprendre, tester, démonter, construire et surtout rencontrer celles et ceux qui inventent demain pour ensuite partager mes découvertes.</p>
+        <p class="hero-role">Aujourd’hui, je poursuis cette aventure chez OVHcloud en tant que Research &amp; Open Innovation Director.</p>
+        <div class="hero-actions">
+          <a class="home-button primary" href="/blog/">Lire le blog <span aria-hidden="true">→</span></a>
+        </div>
+        <SocialIcons />
+      </div>
+      <div class="hero-visual">
+        <div class="terminal-bar"><span class="terminal-lights" aria-hidden="true"><i></i><i></i><i></i></span><span>fannysparty.com</span></div>
+        <div class="logo-stage">
+          <div class="pixel-spark spark-top" aria-hidden="true">+</div>
+          <div class="pixel-spark spark-bottom" aria-hidden="true">+</div>
+          <img src="/logo.svg" alt="Logo historique Approved by Fanny" width="230" height="240" fetchpriority="high" />
+        </div>
+        <div class="terminal-footer"><span aria-hidden="true">&gt; 1000110<span class="terminal-cursor">_</span></span><span>Fanny’s Party</span></div>
+      </div>
+    </section>
+
+    <section class="home-explore" aria-labelledby="explore-title">
+      <div class="section-heading"><h2 id="explore-title">Explorer le site</h2><span class="section-rule" aria-hidden="true"></span></div>
+      <div class="home-grid">
+        <a class="home-tile" href="/blog/">
+          <span class="tile-symbol" aria-hidden="true">&gt;<span>_</span></span>
+          <h3>Le blog</h3>
+          <p>Technologies, découvertes et réflexions personnelles.</p>
+          <span class="tile-link">Lire les articles <span aria-hidden="true">→</span></span>
+        </a>
+        <a class="home-tile" href="/archives/">
+          <span class="tile-symbol archive-symbol" aria-hidden="true">▤</span>
+          <h3>Les archives</h3>
+          <p>{archiveCount} articles et souvenirs du Web depuis {firstYear}.</p>
+          <span class="tile-link">Remonter le temps <span aria-hidden="true">→</span></span>
+        </a>
+        <a class="home-tile" href="/links/">
+          <span class="tile-symbol link-symbol" aria-hidden="true">↗</span>
+          <h3>Me retrouver</h3>
+          <p>Mes liens, mes réseaux et mes projets.</p>
+          <span class="tile-link">Tous les liens <span aria-hidden="true">→</span></span>
+        </a>
+      </div>
+    </section>
+  </div>
 </BaseLayout>
+
+<style>
+  /* La largeur de la nouvelle page reste indépendante de celle des articles. */
+  :global(body:has(.home-v1) .wrapper),
+  :global(body:has(.home-v1) .nav) { max-width: 1152px; }
+  .home-v1 { padding-block: clamp(24px, 5vw, 72px) 48px; }
+  .home-hero { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); gap: clamp(24px, 5vw, 72px); align-items: center; }
+  .hero-copy { min-width: 0; }
+  .home-kicker { display: flex; align-items: center; gap: 9px; font: 600 12px/1.5 var(--font-mono); color: var(--text-muted); margin: 0 0 24px; text-transform: uppercase; letter-spacing: .055em; }
+  .pixel-mark { display: inline-block; width: 10px; height: 10px; background: var(--accent); box-shadow: 4px 4px 0 color-mix(in srgb, var(--accent) 25%, transparent); margin-right: 4px; }
+  .kicker-divider { color: var(--accent-text); }
+  .hero-copy h1 { font-size: clamp(46px, 6vw, 84px); font-weight: 780; letter-spacing: -.075em; line-height: .98; margin: 0 0 20px; text-wrap: initial; }
+  .name-dot { color: var(--accent-text); }
+  .hero-tagline { font-size: clamp(24px, 3.2vw, 39px); font-weight: 620; line-height: 1.14; letter-spacing: -.04em; margin: 0 0 22px; }
+  .hero-intro { color: var(--text-muted); font-size: 17px; line-height: 1.7; max-width: 510px; margin: 0 0 12px; }
+  .hero-role { font-size: 14px; color: var(--text-muted); max-width: 460px; margin: 0; }
+  .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
+  .home-button { display: inline-flex; align-items: center; gap: 20px; justify-content: space-between; padding: 12px 17px; border: 1px solid var(--border); border-radius: 3px; font: 650 14px/1.4 var(--font); text-decoration: none; transition: background var(--transition), color var(--transition); }
+  .home-button.primary { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+  .home-button.primary:hover { color: var(--on-accent); background: color-mix(in srgb, var(--accent) 85%, black); text-decoration: none; }
+  .home-button.secondary { color: var(--text); }
+  .home-button.secondary:hover { color: var(--accent-text); background: var(--surface); text-decoration: none; }
+  .hero-copy :global(.social-icons) { justify-content: flex-start; margin-top: 26px; gap: 18px; }
+  .hero-copy :global(.social-icons svg) { width: 20px; height: 20px; }
+  /* Le logo historique est présenté comme une fenêtre d'ordinateur, sans animation. */
+  .hero-visual { border: 1px solid var(--border); background: var(--surface); border-radius: 6px; min-width: 0; overflow: hidden; box-shadow: 8px 8px 0 color-mix(in srgb, var(--accent) 12%, transparent); }
+  .terminal-bar, .terminal-footer { display: flex; align-items: center; justify-content: space-between; gap: 10px; font: 500 11px/1.5 var(--font-mono); background: var(--background); color: var(--text-muted); padding: 13px 15px; }
+  .terminal-bar { border-bottom: 1px solid var(--border); }
+  .terminal-footer { border-top: 1px solid var(--border); }
+  .terminal-lights { display: inline-flex; gap: 5px; }
+  .terminal-lights i { width: 7px; height: 7px; background: var(--border); border-radius: 1px; }
+  .terminal-lights i:first-child { background: var(--accent); }
+  .logo-stage { position: relative; display: grid; place-items: center; min-height: 330px; padding: 36px; background-image: linear-gradient(var(--border) 1px, transparent 1px), linear-gradient(90deg, var(--border) 1px, transparent 1px); background-size: 24px 24px; }
+  .logo-stage img { display: block; width: min(100%, 255px); height: auto; border-radius: 0; filter: drop-shadow(1.5px 0 0 var(--logo-outline)) drop-shadow(-1.5px 0 0 var(--logo-outline)) drop-shadow(0 1.5px 0 var(--logo-outline)) drop-shadow(0 -1.5px 0 var(--logo-outline)); }
+  .pixel-spark { position: absolute; color: var(--accent-text); font: 500 24px/1 var(--font-mono); }
+  .spark-top { top: 16px; right: 20px; }
+  .spark-bottom { bottom: 17px; left: 20px; }
+  .terminal-cursor { color: var(--accent-text); font-weight: 700; }
+  .home-explore { margin-top: clamp(50px, 7vw, 90px); }
+  .section-heading { display: flex; align-items: center; gap: 24px; margin-bottom: 18px; }
+  .section-heading h2 { font-size: 22px; margin: 0; font-weight: 650; letter-spacing: -.035em; }
+  .section-rule { flex: 1; height: 1px; background: var(--border); }
+  .home-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+  .home-tile { display: flex; flex-direction: column; min-width: 0; border: 1px solid var(--border); padding: 24px; border-radius: 5px; color: var(--text); transition: border-color var(--transition), background var(--transition); }
+  .home-tile:hover { text-decoration: none; color: var(--text); border-color: var(--accent); background: var(--surface); }
+  .tile-symbol { display: block; width: fit-content; color: var(--accent-text); font: 700 27px/1 var(--font-mono); margin-bottom: 19px; }
+  .tile-symbol span { color: var(--text-muted); }
+  .home-tile h3 { margin: 0 0 8px; font-size: 22px; letter-spacing: -.035em; }
+  .home-tile p { font-size: 14px; line-height: 1.65; color: var(--text-muted); margin: 0 0 22px; }
+  .tile-link { margin-top: auto; color: var(--accent-text); font: 600 12px/1.5 var(--font-mono); display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+  @media (max-width: 800px) {
+    .home-hero { grid-template-columns: 1fr; gap: 36px; }
+    .home-v1 { padding-top: 22px; }
+    .hero-visual { max-width: 520px; width: 100%; }
+    .logo-stage { min-height: 270px; }
+    .desktop-break { display: none; }
+    .home-grid { grid-template-columns: 1fr; }
+    .home-tile { padding: 20px; }
+  }
+  @media (max-width: 400px) {
+    .home-kicker { font-size: 10px; gap: 6px; }
+    .hero-copy h1 { font-size: 46px; }
+    .home-button { gap: 8px; padding: 11px 12px; }
+    .logo-stage { min-height: 230px; padding: 22px; }
+  }
+</style>
