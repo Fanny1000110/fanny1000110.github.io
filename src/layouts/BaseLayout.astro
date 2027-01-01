@@ -162,5 +162,6 @@ const copyrightYears = firstYear < year ? `${firstYear}–${year}` : year;
       <span>© {copyrightYears} {SITE.author}</span>
     </footer>
     <ConsentBanner />
+    {(isHome || Astro.url.pathname.replace(/\/$/, "") === "/blog/2027/01/fanny-is-back") && <script is:inline defer src="/fanny-animation.js"></script>}
   </body>
 </html>
