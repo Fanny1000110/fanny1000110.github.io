@@ -11,12 +11,18 @@ interface Props {
 
 const { posts, page = 1, lastPage = 1 } = Astro.props;
 const pageUrl = (n: number) => (n === 1 ? "/blog/" : `/blog/page/${n}/`);
+// Extraire la vignette avant de générer la liste des articles.
+const entries = posts.map(({ id, data, body }) => ({
+  id,
+  data,
+  video: id.includes("/silicon-carne-")
+    ? body?.match(/youtube\.com\/embed\/([A-Za-z0-9_-]{11})/)?.[1]
+    : undefined,
+}));
 ---
 
 {
-  posts.map(({ id, data, body }) => {
-    const video = id.includes("/silicon-carne-") && body?.match(/youtube\.com\/embed\/([A-Za-z0-9_-]{11})/)?.[1];
-    return (
+  entries.map(({ id, data, video }) => (
     <article class="post-entry">
       {video && (
         <a class="sc-preview" href={`/blog/${id}/`} aria-label={data.title}>
