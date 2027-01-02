@@ -8,6 +8,8 @@ const posts = defineCollection({
     title: z.string(),
     date: z.coerce.date(),
     updatedDate: z.coerce.date().optional(),
+    // Vignette locale facultative pour les listes d’articles.
+    thumbnail: z.string().optional(),
     summary: z.string().optional(),
     description: z.string().optional(),
     author: z.string().optional(),

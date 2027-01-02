@@ -27,9 +27,9 @@ const entries = posts.map(({ id, data, body }) => ({
 {
   entries.map(({ id, data, video, bfm }) => (
     <article class="post-entry">
-      {video && (
+      {(data.thumbnail || video) && (
         <a class="sc-preview" href={`/blog/${id}/`} aria-label={data.title}>
-          <img src={`/${bfm ? "bfm-business" : "silicon-carne"}/${video}.jpg`} alt="" loading="lazy" width="640" height="360" />
+          <img src={data.thumbnail ?? `/${bfm ? "bfm-business" : "silicon-carne"}/${video}.jpg`} alt="" loading="lazy" width="640" height="360" />
         </a>
       )}
       <h2>
