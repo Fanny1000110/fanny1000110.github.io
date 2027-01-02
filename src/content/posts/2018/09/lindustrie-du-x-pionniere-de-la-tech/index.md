@@ -11,6 +11,11 @@ originalUrl: "http://fannyb.typepad.com/fannysworld/2018/09/lindustrie-du-x-pion
 
 Hier j'étais sur le plateau de #TechCo  sur BFM Business pour parler VR mais aussi réalité augmentée et services cognitifs sur un sujet très sérieux : l'industrie du X.
 
-*Cette vidéo n'est plus disponible.*
+Le 25 septembre 2018, je retrouvais Raphaël Grably et l’équipe de Dorcel Lab dans Tech & Co. Pour écouter notre discussion, avancez jusqu’à **42 min 42 s** dans le podcast de BFM Business.
 
-<!-- <div class="embed"><iframe src="https://www.bfmtv.com/static/nxt-video/player.html?video=5840056503001&amp;brand=BFMBUSINESS&amp;url=https://bfmbusiness.bfmtv.com/mediaplayer/video/tech-co-2509-1104237.html" title="Contenu intégré" loading="lazy" allowfullscreen></iframe></div> -->
+<div class="embed" data-pagefind-ignore>
+  <a class="sc-poster" href="https://www.bfmtv.com/economie/replay-emissions/tech-and-co/bfm-25-09-tech-co_EN-201809250505.html" target="_blank" rel="noopener noreferrer">
+    <img src="/bfm-business/bfm-2018-09-25.jpg" width="1280" height="720" alt="Tech & Co sur BFM Business" loading="lazy">
+    ▶ Écouter l’émission du 25 septembre (nouvel onglet)
+  </a>
+</div>

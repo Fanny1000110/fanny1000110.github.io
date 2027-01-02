@@ -15,20 +15,21 @@ const pageUrl = (n: number) => (n === 1 ? "/blog/" : `/blog/page/${n}/`);
 const entries = posts.map(({ id, data, body }) => ({
   id,
   data,
+  bfm: id.includes("/bfm-") || !!body?.includes("/bfm-business/bfm-"),
   video: id.includes("/silicon-carne-")
     ? body?.match(/youtube\.com\/embed\/([A-Za-z0-9_-]{11})/)?.[1]
-    : id.includes("/bfm-")
+    : id.includes("/bfm-") || body?.includes("/bfm-business/bfm-")
       ? body?.match(/(?:youtube\.com\/embed|dailymotion\.com\/embed\/video|bfm-business)\/([A-Za-z0-9_-]+)/)?.[1]
       : undefined,
 }));
 ---
 
 {
-  entries.map(({ id, data, video }) => (
+  entries.map(({ id, data, video, bfm }) => (
     <article class="post-entry">
       {video && (
         <a class="sc-preview" href={`/blog/${id}/`} aria-label={data.title}>
-          <img src={`/${id.includes("/bfm-") ? "bfm-business" : "silicon-carne"}/${video}.jpg`} alt="" loading="lazy" width="640" height="360" />
+          <img src={`/${bfm ? "bfm-business" : "silicon-carne"}/${video}.jpg`} alt="" loading="lazy" width="640" height="360" />
         </a>
       )}
       <h2>
